@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    background: linear-gradient(135deg, #001c29, #00384f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+.box{
+    background-color:white;
+    width:90%;
+    max-width:400px;
+    border-radius:2%;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 10px rgb(0, 28, 41);
+}
+.box h2{
+    
+    font-weight: 600;
+    font-size:40px;
+    
+}
+.box #text1{
+    margin-top:20px;
+    margin-bottom:1%;
+    font-weight: 600;
+    font-size:20px;
+
+}
+.box input{
+    height:38px;
+    width:80%;
+    border-radius: 2px;
+    border:1px solid rgb(0, 28, 41);
+    padding-left:5px;
+    margin-top: 5px;
+}
+
+.box button{
+    background-color: rgb(61, 129, 240);
+    color:white;
+    font-weight:400;
+    margin-top:20px;
+    
+    width:50%;
+    height:40px;
+    cursor:pointer;
+    border-radius:5px;
+    border:0px;
+    box-shadow: 0 10px 10px rgb(0, 28, 41);
+    transition: 0.2s ease;
+}
+.box button:active{
+    transform: scale(0.95);
+}
+#qrBox{
+    display: flex;
+    padding-top: 20px;
+    justify-content:center;
+    
+}
+#qrImage{
+    width:100%;
+    max-width:200px;
+    display: none;
+    margin-bottom: 20px;
+}
+
+
+
